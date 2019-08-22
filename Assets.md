@@ -1,4 +1,3 @@
-# Assets
 
 **Images**
   - *Optional - Title Image 
