@@ -1,7 +1,7 @@
 Game Screens and Flow
 
 ![](https://i.postimg.cc/W3pXxSc0/menu.png)
-press *CODE* to go to the code screen
+press *CODE* to go to the code screen \
 ![](https://i.postimg.cc/28nXt01X/bettercode.jpg) \
 Press *START* to start game play
 ![](https://i.postimg.cc/qRmjrnpS/Gameplay.png)
