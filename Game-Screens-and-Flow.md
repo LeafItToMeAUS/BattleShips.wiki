@@ -1,5 +1,9 @@
 Game Screens and Flow
 
+flowchart:
+
+https://i.postimg.cc/kXVfrfBd/flowchart.jpg
+
 ![](https://i.postimg.cc/W3pXxSc0/menu.png) \
 press *CODE* to go to the code screen \
 ![](https://i.postimg.cc/28nXt01X/bettercode.jpg) \
