@@ -25,7 +25,7 @@ Illegal Moves
 *Wait for your turn.
  
 ## Other Mechanics and rules
-* The ship is not sunk unless all parts of it has been hit by a torpedo.
+*The ship is not sunk unless all parts of it has been hit by a torpedo.
 This is sunk.
 ![Sunk](https://github.com/LeafItToMeAUS/BattleShips/blob/master/SUNK.png)
 
