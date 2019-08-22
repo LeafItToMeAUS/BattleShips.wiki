@@ -14,6 +14,7 @@ Images
   
 **Other**
   - Explosion image (for when a player hits a ship)
+
 Audio Files
   - An explosion noise 
   - Ambient and captivating music
