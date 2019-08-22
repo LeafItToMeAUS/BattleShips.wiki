@@ -1,4 +1,8 @@
 # Gameplay
+NOTE for diagrams:
+* Blue is a free space on the game board (game map).
+* Red is a coordinate that has been hit.
+* Black is a piece of a battleship.
 
 ## Core Mechanics
 A two-player game where battleships of various shapes and sizes are placed onto a game board (game map). Players take turn choosing a coordinate and firing, trying to sink each other's battleship. If a players' ships are all sunk; you lose the game.
