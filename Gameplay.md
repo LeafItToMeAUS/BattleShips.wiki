@@ -15,7 +15,7 @@ Legal Moves
 If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.
 ![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)
 Or else it is a miss.
-
+/n
 ![Miss](https://github.com/LeafItToMeAUS/BattleShips/blob/master/MISS.png)
 Illegal Moves
 * You can not choose another coordinate after firing.
