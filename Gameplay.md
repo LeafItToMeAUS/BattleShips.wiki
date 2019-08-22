@@ -13,7 +13,7 @@ Legal Moves
 *Choose to fire.
 * If all enemy ships are sunk; you win.
 If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.
-![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)
+![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)  
 Or else it is a miss.
 
 ![Miss](https://github.com/LeafItToMeAUS/BattleShips/blob/master/MISS.png)
