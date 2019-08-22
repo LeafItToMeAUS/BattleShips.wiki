@@ -4,6 +4,7 @@ Images
   - *Optional - Title Image 
   - A Game-board image
   - A background Image
+
 **Ships**
   - A Carrier image(1 x 5 ship)
   - A Battleship image(1 x 4 ship)
