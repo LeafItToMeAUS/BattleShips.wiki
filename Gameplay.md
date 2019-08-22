@@ -15,6 +15,7 @@ Legal Moves
 If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.
 ![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)
 Or else it is a miss.
+
 ![Miss](https://github.com/LeafItToMeAUS/BattleShips/blob/master/MISS.png)
 Illegal Moves
 * You can not choose another coordinate after firing.
@@ -27,5 +28,6 @@ During Opponent's turn
 * The ship is not sunk unless all parts of it has been hit by a torpedo.
 This is sunk.
 ![Sunk](https://github.com/LeafItToMeAUS/BattleShips/blob/master/SUNK.png)
+
 This is not sunk.
 ![Not Sunk](https://github.com/LeafItToMeAUS/BattleShips/blob/master/NOT%20SUNK.png)
