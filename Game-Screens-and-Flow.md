@@ -1,6 +1,6 @@
 Game Screens and Flow
 
-![]([url=https://postimg.cc/mPLyfZJT][img]https://i.postimg.cc/mPLyfZJT/credits.png[/img][/url])
+![](https://postimg.cc/mPLyfZJT])
 Press *START* to start game play
 ![](C:\Users\pauli\OneDrive\Documents\battleship\Gameplay.png)
 When game is won the game transitions to the "Battle Report" screen
