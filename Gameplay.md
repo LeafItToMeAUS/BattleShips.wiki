@@ -14,7 +14,8 @@ Legal Moves
 * The player can choose a coordinate(s) on the game board (game map).
 * Choose to fire.
 * If all enemy ships are sunk; you win.
-If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.  
+If the player's choice of coordinate overlaps with the opponent's ship(s):  
+It is a hit.  
 ![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)  
 Or else it is a miss.  
 
@@ -27,7 +28,7 @@ Illegal Moves
 * Wait for your turn.
  
 ## Other Mechanics and rules
-* The ship is not sunk unless all parts of it has been hit by a torpedo.
+* The ship is not sunk unless all parts of it has been hit by a torpedo.  
 This is sunk.  
 ![Sunk](https://github.com/LeafItToMeAUS/BattleShips/blob/master/SUNK.png)  
 
