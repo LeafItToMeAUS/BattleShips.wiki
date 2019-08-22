@@ -1,1 +1,31 @@
-Gameplay
+### Gameplay
+
+## Core Mechanics
+A two-player game where battleships of various shapes and sizes are placed onto a game board (game map). Players take turn choosing a coordinate and firing, trying to sink each other's battleship. If a players' ships are all sunk; you lose the game.
+
+#At the start of the game
+Legal Moves
+* Both players must place their battleships onto the game board (game map)
+
+#During Players Turn
+Legal Moves
+*The player can choose a coordinate(s) on the game board (game map).
+*Choose to fire.
+* If all enemy ships are sunk; you win.
+If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.
+![HIT](https://imgur.com/AlVItyT)
+or else it is a miss.
+![MISS](https://imgur.com/Q2P9N3C)
+Illegal Moves
+* You can not choose another coordinate after firing.
+
+During Opponent's turn
+*If all your battleships are sunk, you lose the game.
+*Wait for your turn.
+ 
+##Other Mechanics and rules
+* The ship is not sunk unless all parts of it has been hit by a torpedo.
+This is sunk.
+![SUNK](https://imgur.com/XyNX6st)
+This is not sunk.
+![Not Sunk](https://imgur.com/4rL1MP7)
