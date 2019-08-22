@@ -5,7 +5,9 @@ A two-player game where battleships of various shapes and sizes are placed onto 
 
 ## At the start of the game
 Legal Moves
-* Both players must place their battleships onto the game board (game map)
+* Both players must place their battleships onto the game board (game map).
+* Battleships must be inside the boundary of the game board (game map).
+* Battleships can not overlap each other.
 
 ### During Players Turn
 Legal Moves
