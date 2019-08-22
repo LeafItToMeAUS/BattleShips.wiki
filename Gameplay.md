@@ -3,17 +3,17 @@
 ## Core Mechanics
 A two-player game where battleships of various shapes and sizes are placed onto a game board (game map). Players take turn choosing a coordinate and firing, trying to sink each other's battleship. If a players' ships are all sunk; you lose the game.
 
-#At the start of the game
+# At the start of the game
 Legal Moves
 * Both players must place their battleships onto the game board (game map)
 
-#During Players Turn
+# During Players Turn
 Legal Moves
 *The player can choose a coordinate(s) on the game board (game map).
 *Choose to fire.
 * If all enemy ships are sunk; you win.
 If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.
-![HIT](https://imgur.com/AlVItyT)
+![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)
 or else it is a miss.
 ![MISS](https://imgur.com/Q2P9N3C)
 Illegal Moves
