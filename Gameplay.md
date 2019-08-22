@@ -9,8 +9,8 @@ Legal Moves
 
 ### During Players Turn
 Legal Moves
-*The player can choose a coordinate(s) on the game board (game map).
-*Choose to fire.
+* The player can choose a coordinate(s) on the game board (game map).
+* Choose to fire.
 * If all enemy ships are sunk; you win.
 If the player's choice of coordinate overlaps with the opponent's ship(s) then it is a hit.  
 ![HIT](https://github.com/LeafItToMeAUS/BattleShips/blob/master/HIT.png?raw=true)  
