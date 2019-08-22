@@ -1,6 +1,8 @@
 Game Screens and Flow
 
 ![](https://i.postimg.cc/W3pXxSc0/menu.png)
+press *CODE* to go to the code screen
+![](https://postimg.cc/sQQmXVpb)
 Press *START* to start game play
 ![](https://i.postimg.cc/qRmjrnpS/Gameplay.png)
 When game is won the game transitions to the "Battle Report" screen \
