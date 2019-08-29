@@ -42,3 +42,10 @@ Build.sh
 Run.sh
 * Run.sh detects the operating system of the user’s computer and determines the game’s name.
 
+Obsolete or duplicated files, not in use:
+* There's a duplicate of the 'Resources' folder in bin and the main file.
+* Therefore animations, bundles, fonts, images, panels, sounds, highscore.txt, SwinGame.icns and SwinGame icon are all duplicated.
+
+
+
+
