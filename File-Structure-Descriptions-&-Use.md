@@ -27,18 +27,18 @@ Bin
 
 
 
-* Lib
+Lib
 * The Lib folder contains the various libraries that the code is utilising, these libraries include, “godly”, “mac”, “sdl13” folders 
 * These folders contain one text file each as well as a “win” folder which contains many different dll files.
 * The lib folder also contains a cygpath file which is used to convert Windows native filenames to Cygwin POSIX-style pathnames and back. Aswell as a “SwinGame.dll” and “SwinGame.dll.mdb 
 * SwinGame.dll.mbd contains the swingame library.
 
-* Src 
+Src 
 * The src folder contains the different sources that the code needs, this includes the files for models and controllers used in the game.
 
-* Build.sh
+Build.sh
 * The Build.sh file contains code the compiles all the files needed to run the battleship program, the program compiles the files differently depending on the user’s operating system.
 
-* Run.sh
+Run.sh
 * Run.sh detects the operating system of the user’s computer and determines the game’s name.
 
